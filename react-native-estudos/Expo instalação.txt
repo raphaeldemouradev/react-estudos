@@ -1,0 +1,19 @@
+npm install -g expo-cli
+
+melhor:
+npx create-expo-app --template blank
+
+Atualizar SDK:
+npx expo install expo@latest
+
+Corrigir dependências:
+npx expo install --fix
+
+Verificar conflitos: 
+npx expo doctor
+
+--
+iniciar teste:
+cd NomeDoSeuProjeto
+
+npx expo start --tunnel
